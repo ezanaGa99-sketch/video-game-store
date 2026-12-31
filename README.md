@@ -78,4 +78,4 @@ This is the product search. If the user leaves an option empty, that filter lets
 
 ## Acknowledgments
 
-I used Claude (AI) to help me write code, debug and write this README.
+I used Claude (AI) for a lot of help 
